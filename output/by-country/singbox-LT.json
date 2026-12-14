@@ -4,47 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 01 - bqpbqt",
-      "server": "195.238.126.20",
-      "server_port": 9002,
-      "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - bqpbqt",
-      "server": "195.238.126.20",
-      "server_port": 9001,
-      "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - bqpbqt",
-      "server": "195.238.126.20",
-      "server_port": 9078,
-      "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 04 - bqpbqt",
-      "server": "84.32.109.20",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 01 - bqpbqt",
+      "server": "45.15.179.54",
       "server_port": 443,
-      "uuid": "ee18d188-14cc-417e-beb1-70e4add6d023",
-      "flow": "xtls-rprx-vision",
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
       "tls": {
         "enabled": true,
-        "server_name": "litv.nztvpn.com",
+        "server_name": "bdc5a0t.lt4.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "3jySGemfaqPZ2vM66Qtzo5SotO3eoRn1FeGaKp6KBQ4",
-          "short_id": "0da7e14db353e7d0"
+          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+          "short_id": "0b7a02ad3ef5b4e3"
         }
       }
     },
@@ -53,20 +28,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 (Lithuania) 01 - bqpbqt",
-        "🇱🇹 立陶宛 (Lithuania) 02 - bqpbqt",
-        "🇱🇹 立陶宛 (Lithuania) 03 - bqpbqt",
-        "🇱🇹 立陶宛 (Lithuania) 04 - bqpbqt"
+        "🇱🇹 立陶宛 (Lithuania) 01 - bqpbqt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 (Lithuania) 01 - bqpbqt",
-        "🇱🇹 立陶宛 (Lithuania) 02 - bqpbqt",
-        "🇱🇹 立陶宛 (Lithuania) 03 - bqpbqt",
-        "🇱🇹 立陶宛 (Lithuania) 04 - bqpbqt"
+        "🇱🇹 立陶宛 (Lithuania) 01 - bqpbqt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

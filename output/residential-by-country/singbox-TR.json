@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - bqpbqt",
-      "server": "5.252.179.15",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - bqpbqt",
+      "server": "188.132.174.106",
       "server_port": 443,
-      "uuid": "0ab273e4-cea6-41d0-bbab-41071d2fc455",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.com",
+        "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "XQB2zIgrhD8AtxgYFM8UiiWYt1sLVBLhMg1M4-sGMAY",
-          "short_id": "296f27de82dad7ff"
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - bqpbqt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - bqpbqt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - bqpbqt"
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - bqpbqt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

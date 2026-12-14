@@ -5,18 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - bqpbqt
-  server: 188.225.38.216
-  port: 443
+  server: 196.198.111.206
+  port: 8443
   udp: true
   type: vless
-  uuid: 30292475-4666-4c26-bcb2-338a0919958b
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
   tls: true
-  servername: lalibobi.online
+  servername: 6b128932-v4.cervantes.org.uk
   skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: lalibobi.orbit.v3.Connect
 proxy-groups:
 - name: PROXIES
   type: select
