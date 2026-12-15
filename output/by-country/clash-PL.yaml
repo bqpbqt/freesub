@@ -6,30 +6,17 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - bqpbqt
   server: 217.30.10.44
-  port: 9062
+  port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 (Poland) 02 - bqpbqt
-  server: 45.198.0.190
-  port: 8446
-  udp: true
-  type: vless
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: w4olXG-0Yac614n5CMtBO34TDu3jov6FYNKxYqhaSV8
-    short-id: a1b2c3d4e5f646
-  servername: www.nvidia.com
-  client-fingerprint: randomized
-- name: 🇵🇱 波兰 (Poland) 03 - bqpbqt
   server: 177.3.252.240
   port: 8443
   udp: true
   type: vless
-  uuid: 5ea74f77-96e6-447e-9f7a-4d7e6d370d3e
+  uuid: 54269103-6299-4578-bcd2-6e00bf22c66f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -37,32 +24,76 @@ proxies:
     short-id: a1ab5a56bccba12e
   servername: hub.zadonat.net
   client-fingerprint: safari
-- name: 🇵🇱 波兰 (Poland) 04 - bqpbqt
-  server: 31.59.159.12
+- name: 🇵🇱 波兰 (Poland) 03 - bqpbqt
+  server: 144.31.171.20
   port: 443
   udp: true
   type: vless
-  uuid: c1f0c792-b2d8-49f0-a56f-a8a304f2bfa6
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 04 - bqpbqt
+  server: 2.27.255.205
+  port: 9443
+  udp: true
+  type: vless
+  uuid: b1913e3d-2d59-425f-be9b-f22b74684424
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: pol.milas.top
+  servername: stonearchive.makhkets.ru
+  skip-cert-verify: false
   client-fingerprint: firefox
 - name: 🇵🇱 波兰 (Poland) 05 - bqpbqt
-  server: pl-01-01.kibosub.com
+  server: 188.130.139.13
+  port: 8506
+  udp: true
+  type: vless
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: figuno.karzino-connected.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 06 - bqpbqt
+  server: 177.3.252.155
   port: 443
   udp: true
   type: vless
-  uuid: 0ef9107b-1eee-4e2e-bfe2-a62c91db7576
+  uuid: 019c3410-5bef-4be8-997b-41a80ce2391e
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: d2QXVNMTOQId1hkH2QjgwSmmiAmV1VzuTGqKx60JLUs
-  servername: pl-01-01.kibosub.com
+  servername: media-155.cdcult.ru
+  skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 06 - bqpbqt
+- name: 🇵🇱 波兰 (Poland) 07 - bqpbqt
+  server: 195.206.235.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  servername: 85d9e9g.pl17.hopnode.icu
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: df97e0be0d84
+- name: 🇵🇱 波兰 (Poland) 08 - bqpbqt
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR
+  sni: static.24ip.me
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 (Poland) 09 - bqpbqt
   server: 45.198.0.190
   port: 2224
   udp: true
@@ -74,39 +105,18 @@ proxies:
     public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
     short-id: cd
   servername: www.nvidia.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 07 - bqpbqt
-  server: rn.q1t.fun
-  port: 443
+  client-fingerprint: randomized
+- name: 🇵🇱 波兰 (Poland) 10 - bqpbqt
+  server: 188.130.233.23
+  port: 8506
   udp: true
   type: vless
-  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
   flow: xtls-rprx-vision
   tls: true
-  servername: rn.q1t.fun
+  servername: loravu.karzino-connected.com
   skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 - bqpbqt
-  server: 200.165.226.254
-  port: 25565
-  udp: true
-  type: vless
-  uuid: 05fc7e85-546c-4439-9be7-8f3870949373
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 09 - bqpbqt
-  server: 151.115.101.137
-  port: 443
-  udp: true
-  type: trojan
-  password: Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v
-  sni: 151.115.101.137
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -121,6 +131,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - bqpbqt
   - 🇵🇱 波兰 (Poland) 08 - bqpbqt
   - 🇵🇱 波兰 (Poland) 09 - bqpbqt
+  - 🇵🇱 波兰 (Poland) 10 - bqpbqt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -135,5 +146,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - bqpbqt
   - 🇵🇱 波兰 (Poland) 08 - bqpbqt
   - 🇵🇱 波兰 (Poland) 09 - bqpbqt
+  - 🇵🇱 波兰 (Poland) 10 - bqpbqt
 rules:
 - MATCH,PROXIES

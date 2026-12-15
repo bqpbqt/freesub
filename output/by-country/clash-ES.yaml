@@ -5,13 +5,32 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - bqpbqt
+  server: 5.188.181.201
+  port: 9020
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: BNmAXXxAHYpTRdzu
+- name: 🇪🇸 西班牙 (Spain) 02 - bqpbqt
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 02 - bqpbqt
+- name: 🇪🇸 西班牙 (Spain) 03 - bqpbqt
+  server: 2f32c9x.es17.hollins.pics
+  port: 443
+  udp: true
+  type: vless
+  uuid: 004c6132-9af7-550a-aa73-ce5f8986dbcf
+  tls: true
+  reality-opts:
+    public-key: m5xk3pC0vlxSZfdyYEVcDOcgefZEVXXOhygkRFiB1G8
+    short-id: be038a1c29427792
+  servername: 2f32c9x.es17.hollins.pics
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 04 - bqpbqt
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -22,20 +41,7 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: edge
-- name: 🇪🇸 西班牙 (Spain) 03 - bqpbqt
-  server: 83.147.18.3
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
-    short-id: fd8cf7e1173f0edb
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -44,6 +50,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 01 - bqpbqt
   - 🇪🇸 西班牙 (Spain) 02 - bqpbqt
   - 🇪🇸 西班牙 (Spain) 03 - bqpbqt
+  - 🇪🇸 西班牙 (Spain) 04 - bqpbqt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,5 +59,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 01 - bqpbqt
   - 🇪🇸 西班牙 (Spain) 02 - bqpbqt
   - 🇪🇸 西班牙 (Spain) 03 - bqpbqt
+  - 🇪🇸 西班牙 (Spain) 04 - bqpbqt
 rules:
 - MATCH,PROXIES
