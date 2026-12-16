@@ -26,26 +26,44 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - bqpbqt",
-      "server": "api.14887277.xyz",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "server": "78.159.246.83",
+      "server_port": 445,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
       "tls": {
         "enabled": true,
-        "server_name": "bioton-trade.ru",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "passport.yandex.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "short_id": ""
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - bqpbqt",
+      "server": "f776ae32.al4.hopnode.icu",
+      "server_port": 443,
+      "uuid": "e777327e-b885-4aba-9a4f-e0d0fc0986fb",
+      "tls": {
+        "enabled": true,
+        "server_name": "f776ae32.al4.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik",
+          "short_id": "dc05dd1014774457"
         }
       }
     },
@@ -55,7 +73,8 @@
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - bqpbqt",
-        "🇷🇺 俄罗斯 (Russia) 02 - bqpbqt"
+        "🇷🇺 俄罗斯 (Russia) 02 - bqpbqt",
+        "🇷🇺 俄罗斯 (Russia) 03 - bqpbqt"
       ]
     },
     {
@@ -63,7 +82,8 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - bqpbqt",
-        "🇷🇺 俄罗斯 (Russia) 02 - bqpbqt"
+        "🇷🇺 俄罗斯 (Russia) 02 - bqpbqt",
+        "🇷🇺 俄罗斯 (Russia) 03 - bqpbqt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
