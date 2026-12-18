@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - bqpbqt",
-      "server": "136.176.200.18",
+      "server": "136.176.200.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - bqpbqt",
-      "server": "136.176.200.9",
+      "server": "136.176.200.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -40,19 +40,7 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - bqpbqt",
-      "server": "vpn-tw-002.fastervpn.world",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1",
+        "server_name": "https%25253a",
         "insecure": true
       }
     },
@@ -64,8 +52,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - bqpbqt",
         "🇹🇼 中国台湾 (Taiwan) 02 - bqpbqt",
         "🇹🇼 中国台湾 (Taiwan) 03 - bqpbqt",
-        "🇹🇼 中国台湾 (Taiwan) 04 - bqpbqt",
-        "🇹🇼 中国台湾 (Taiwan) 05 - bqpbqt"
+        "🇹🇼 中国台湾 (Taiwan) 04 - bqpbqt"
       ]
     },
     {
@@ -75,8 +62,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - bqpbqt",
         "🇹🇼 中国台湾 (Taiwan) 02 - bqpbqt",
         "🇹🇼 中国台湾 (Taiwan) 03 - bqpbqt",
-        "🇹🇼 中国台湾 (Taiwan) 04 - bqpbqt",
-        "🇹🇼 中国台湾 (Taiwan) 05 - bqpbqt"
+        "🇹🇼 中国台湾 (Taiwan) 04 - bqpbqt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
