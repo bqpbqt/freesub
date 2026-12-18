@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - bqpbqt
+  server: 158.173.247.130
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇭 泰国 (Thailand) 02 - bqpbqt
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -15,7 +22,7 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 02 - bqpbqt
+- name: 🇹🇭 泰国 (Thailand) 03 - bqpbqt
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -26,7 +33,7 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 03 - bqpbqt
+- name: 🇹🇭 泰国 (Thailand) 04 - bqpbqt
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -37,7 +44,7 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04 - bqpbqt
+- name: 🇹🇭 泰国 (Thailand) 05 - bqpbqt
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -57,6 +64,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - bqpbqt
   - 🇹🇭 泰国 (Thailand) 03 - bqpbqt
   - 🇹🇭 泰国 (Thailand) 04 - bqpbqt
+  - 🇹🇭 泰国 (Thailand) 05 - bqpbqt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -66,5 +74,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 02 - bqpbqt
   - 🇹🇭 泰国 (Thailand) 03 - bqpbqt
   - 🇹🇭 泰国 (Thailand) 04 - bqpbqt
+  - 🇹🇭 泰国 (Thailand) 05 - bqpbqt
 rules:
 - MATCH,PROXIES

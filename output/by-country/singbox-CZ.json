@@ -33,26 +33,12 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇿 捷克 (Czech) 03 - bqpbqt",
-      "server": "91.146.124.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇿 捷克 (Czech) 01 - bqpbqt",
-        "🇨🇿 捷克 (Czech) 02 - bqpbqt",
-        "🇨🇿 捷克 (Czech) 03 - bqpbqt"
+        "🇨🇿 捷克 (Czech) 02 - bqpbqt"
       ]
     },
     {
@@ -60,8 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇿 捷克 (Czech) 01 - bqpbqt",
-        "🇨🇿 捷克 (Czech) 02 - bqpbqt",
-        "🇨🇿 捷克 (Czech) 03 - bqpbqt"
+        "🇨🇿 捷克 (Czech) 02 - bqpbqt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
