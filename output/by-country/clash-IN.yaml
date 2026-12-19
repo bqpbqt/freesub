@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - bqpbqt
   server: 155.117.141.16
   port: 52014
@@ -36,19 +36,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 04 - bqpbqt
-  server: 155.117.141.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 05 - bqpbqt
   server: 155.117.141.8
   port: 1270
   udp: true
@@ -59,19 +48,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 06 - bqpbqt
-  server: 13.140.56.100
-  port: 14430
+- name: 🇮🇳 印度 (India) 05 - bqpbqt
+  server: 155.117.141.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 07 - bqpbqt
-  server: 178.212.35.198
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 06 - bqpbqt
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
@@ -82,6 +71,30 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 07 - bqpbqt
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: in-152.67.8.205-0179
+- name: 🇮🇳 印度 (India) 08 - bqpbqt
+  server: 13.140.56.100
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 proxy-groups:
 - name: PROXIES
   type: select
@@ -94,6 +107,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - bqpbqt
   - 🇮🇳 印度 (India) 06 - bqpbqt
   - 🇮🇳 印度 (India) 07 - bqpbqt
+  - 🇮🇳 印度 (India) 08 - bqpbqt
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -106,5 +120,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 05 - bqpbqt
   - 🇮🇳 印度 (India) 06 - bqpbqt
   - 🇮🇳 印度 (India) 07 - bqpbqt
+  - 🇮🇳 印度 (India) 08 - bqpbqt
 rules:
 - MATCH,PROXIES
