@@ -17,18 +17,28 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇳🇿 新西兰 (New Zealand) 02 - bqpbqt",
+      "server": "151.241.36.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇿 新西兰 (New Zealand) 01 - bqpbqt"
+        "🇳🇿 新西兰 (New Zealand) 01 - bqpbqt",
+        "🇳🇿 新西兰 (New Zealand) 02 - bqpbqt"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇿 新西兰 (New Zealand) 01 - bqpbqt"
+        "🇳🇿 新西兰 (New Zealand) 01 - bqpbqt",
+        "🇳🇿 新西兰 (New Zealand) 02 - bqpbqt"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

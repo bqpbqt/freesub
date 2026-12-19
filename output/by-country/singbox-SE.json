@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 01 - bqpbqt",
-      "server": "45.159.13.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - bqpbqt",
       "server": "138.199.55.243",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,35 +13,27 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - bqpbqt",
-      "server": "45.159.13.18",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - bqpbqt",
+      "server": "151.247.88.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - bqpbqt",
+      "server": "45.159.13.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 04 - bqpbqt",
-      "server": "82.24.154.159",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "tls": {
-        "enabled": true,
-        "server_name": "62901fg.se1.tidalnest.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "-9BjhPAeRI9jVCSDQ_R0ZL_TQMqwOymyiWe0mgyH-S4",
-          "short_id": "f1ef7dc0c7792a28"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "6017dcf0f4ca"
-      }
+      "server": "45.159.13.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -75,7 +59,7 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 06 - bqpbqt",
-      "server": "151.247.88.8",
+      "server": "45.159.13.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -88,7 +72,7 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 07 - bqpbqt",
-      "server": "45.159.13.8",
+      "server": "151.247.88.26",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -114,7 +98,7 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 09 - bqpbqt",
-      "server": "62.93.166.184",
+      "server": "151.247.88.44",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -136,7 +120,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -147,20 +131,7 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 11 - bqpbqt",
-      "server": "62.93.166.180",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 12 - bqpbqt",
-      "server": "138.199.55.230",
+      "server": "151.247.88.62",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -172,7 +143,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇸🇪 瑞典 (Sweden) 13 - bqpbqt",
+      "tag": "🇸🇪 瑞典 (Sweden) 12 - bqpbqt",
       "server": "48.102.166.185",
       "server_port": 443,
       "password": "aa1277571258a76e3274aa6bb30e38aa",
@@ -184,6 +155,19 @@
       "obfs": {
         "type": "salamander",
         "password": "da46afcd70aee39439c6bfdafa387235"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 13 - bqpbqt",
+      "server": "151.247.88.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
